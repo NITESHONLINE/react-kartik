@@ -80,7 +80,7 @@ const Home = () => {
                   <h3 class="mb-2 text-sm text-gray-400">{data?.name}</h3>
                 </div>
                 <button onClick={() => handleDeleteProduct(i)}><MdDelete /></button>
-                <button><FaEdit /></button>
+                <Link to={`/edit/${i}`}><FaEdit /></Link>
                 <button class="group mx-auto mb-2 flex h-10 w-10/12 items-stretch overflow-hidden rounded-md text-gray-600">
                   <div class="flex w-full items-center justify-center bg-gray-100 text-xs uppercase transition group-hover:bg-emerald-600 group-hover:text-white">Add</div>
                   <div class="flex items-center justify-center bg-gray-200 px-5 transition group-hover:bg-emerald-500 group-hover:text-white">+</div>
