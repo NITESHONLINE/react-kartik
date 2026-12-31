@@ -12,8 +12,6 @@ const AddProduct = (props) => {
     const handleAddProduct = (e)=> {
         e.preventDefault()
         const singelProduct = {name,description,price,image};
-        console.log(singelProduct);
-
         props.addproduct(singelProduct)
     }
 
